@@ -1,0 +1,28 @@
+{
+  "name": "pqc-gas-cost-comparison",
+  "version": "1.0.0",
+  "description": "Empirical gas cost comparison between ECDSA and ML-DSA-44 (Post-Quantum Cryptography) on Ethereum",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "compile": "hardhat compile",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "ethereum",
+    "post-quantum-cryptography",
+    "ML-DSA-44",
+    "ECDSA",
+    "gas-cost",
+    "blockchain",
+    "hardhat"
+  ],
+  "author": "Web3 & DevSecOps Research",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.10"
+  }
+}
